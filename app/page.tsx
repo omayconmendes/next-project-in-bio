@@ -1,7 +1,13 @@
-import Image from "next/image";
+import Hero from "@/app/components/hero";
 
 export default function Home() {
   return (
-      <h1>Hello world</h1>
-  );
+      <div className={"max-w-7xl mx-auto"}>
+        <Hero />
+        {/*<Header />*/}
+        {/*<VideoExplanation />*/}
+        {/*<Pricing />*/}
+        {/*<FAQ />*/}
+      </div>
+  )
 }
