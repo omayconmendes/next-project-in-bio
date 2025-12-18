@@ -1,8 +1,8 @@
 import TextInput from "@/app/components/ui/text-input";
-import UserCard from "@/app/components/commons/user-card";
+import UserCard from "@/app/components/shared/user-card";
 import Button from "@/app/components/ui/button";
-import TotalVisits from "@/app/components/commons/total-visits";
-import ProjectCard from "@/app/components/commons/project-card";
+import TotalVisits from "@/app/components/shared/total-visits";
+import ProjectCard from "@/app/components/shared/project-card";
 
 export default function Hero() {
     return (
